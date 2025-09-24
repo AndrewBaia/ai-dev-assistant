@@ -242,4 +242,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ⭐ **Star this repository if you found it helpful!**
 
-<img width="1532" height="988" alt="image" src="https://github.com/user-attachments/assets/927c094a-3b67-4f34-9345-5d2780545a2b" />
+<img width="1513" height="1033" alt="image" src="https://github.com/user-attachments/assets/e4161deb-5aac-4497-9249-fd24ea640168" />
+<img width="1411" height="485" alt="image" src="https://github.com/user-attachments/assets/b1a90eb9-bd1f-4308-ba9d-128eda74307b" />
+
+
