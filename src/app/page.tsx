@@ -1,103 +1,107 @@
-import Image from "next/image";
+'use client'
+
+import { ChatInterface } from '@/components/chat-interface'
+import { ProjectManager } from '@/components/project-manager'
+import { Header } from '@/components/header'
+import { Bot, Code, Sparkles } from 'lucide-react'
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gradient-to-br from-zinc-50 via-white to-zinc-100 dark:from-zinc-950 dark:via-zinc-900 dark:to-zinc-950">
+      <Header />
+      <main className="container mx-auto px-4 py-12 min-h-screen">
+        {/* Hero Section */}
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center space-x-2 bg-zinc-100 dark:bg-zinc-800 px-4 py-2 rounded-full text-sm font-medium text-zinc-700 dark:text-zinc-300 mb-6">
+            <Sparkles className="h-4 w-4" />
+            <span>AI-Powered Development Platform</span>
+          </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+          <h1 className="text-5xl font-bold text-zinc-900 dark:text-zinc-100 mb-6 leading-tight">
+            Build Faster with
+            <span className="bg-gradient-to-r from-zinc-600 to-zinc-900 dark:from-zinc-400 dark:to-zinc-100 bg-clip-text text-transparent"> AI Intelligence</span>
+          </h1>
+
+          <p className="text-xl text-zinc-600 dark:text-zinc-400 max-w-3xl mx-auto mb-8 leading-relaxed">
+            Experience the future of development with our AI-powered assistant.
+            Powered by Next.js, TypeScript, LangChain & LangGraph for unparalleled productivity.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-4 mb-12">
+            <div className="flex items-center space-x-2 bg-white dark:bg-zinc-800 px-4 py-2 rounded-lg shadow-sm border border-zinc-200 dark:border-zinc-700">
+              <Bot className="h-4 w-4 text-zinc-600 dark:text-zinc-400" />
+              <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">AI Chat</span>
+            </div>
+            <div className="flex items-center space-x-2 bg-white dark:bg-zinc-800 px-4 py-2 rounded-lg shadow-sm border border-zinc-200 dark:border-zinc-700">
+              <Code className="h-4 w-4 text-zinc-600 dark:text-zinc-400" />
+              <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Code Generation</span>
+            </div>
+            <div className="flex items-center space-x-2 bg-white dark:bg-zinc-800 px-4 py-2 rounded-lg shadow-sm border border-zinc-200 dark:border-zinc-700">
+              <Sparkles className="h-4 w-4 text-zinc-600 dark:text-zinc-400" />
+              <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">Project Management</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Features Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          <div className="bg-white dark:bg-zinc-900 rounded-2xl p-8 shadow-lg border border-zinc-200 dark:border-zinc-800 hover:shadow-xl transition-shadow duration-300">
+            <div className="flex items-center space-x-3 mb-6">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-700">
+                <Bot className="h-6 w-6 text-zinc-700 dark:text-zinc-300" />
+              </div>
+              <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">
+                AI Chat Assistant
+              </h2>
+            </div>
+            <p className="text-zinc-600 dark:text-zinc-400 mb-6 leading-relaxed">
+              Engage in intelligent conversations with our AI assistant powered by LangChain and OpenAI GPT-4.
+              Get instant help with coding questions, debugging, and development guidance.
+            </p>
+            <ChatInterface />
+          </div>
+
+          <div className="bg-white dark:bg-zinc-900 rounded-2xl p-8 shadow-lg border border-zinc-200 dark:border-zinc-800 hover:shadow-xl transition-shadow duration-300">
+            <div className="flex items-center space-x-3 mb-6">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-700">
+                <Code className="h-6 w-6 text-zinc-700 dark:text-zinc-300" />
+              </div>
+              <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">
+                Project Manager
+              </h2>
+            </div>
+            <p className="text-zinc-600 dark:text-zinc-400 mb-6 leading-relaxed">
+              Organize your development projects with AI-powered code generation.
+              Create, manage, and collaborate on projects with intelligent assistance.
+            </p>
+            <ProjectManager />
+          </div>
+        </div>
+
+        {/* Tech Stack Section */}
+        <div className="text-center">
+          <h3 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100 mb-8">
+            Built with Modern Technologies
+          </h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {[
+              { name: 'Next.js 15', description: 'React Framework' },
+              { name: 'TypeScript', description: 'Type Safety' },
+              { name: 'LangChain', description: 'AI Framework' },
+              { name: 'tRPC', description: 'Type-Safe APIs' },
+              { name: 'Prisma', description: 'Database ORM' },
+              { name: 'Tailwind', description: 'Modern CSS' },
+              { name: 'NextAuth', description: 'Authentication' },
+              { name: 'Docker', description: 'Containerization' }
+            ].map((tech) => (
+              <div key={tech.name} className="bg-white dark:bg-zinc-900 rounded-lg p-4 shadow-sm border border-zinc-200 dark:border-zinc-800">
+                <h4 className="font-semibold text-zinc-900 dark:text-zinc-100 mb-1">{tech.name}</h4>
+                <p className="text-sm text-zinc-600 dark:text-zinc-400">{tech.description}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
     </div>
-  );
+  )
 }
