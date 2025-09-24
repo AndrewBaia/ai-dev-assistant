@@ -236,8 +236,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Andrew Baía**
 - GitHub: [@AndrewBaia](https://github.com/AndrewBaia)
-- Location: Belém - PA - Brazil
+- Location: São Paulo - SP - Brazil
 
 ---
 
 ⭐ **Star this repository if you found it helpful!**
+
+<img width="1532" height="988" alt="image" src="https://github.com/user-attachments/assets/927c094a-3b67-4f34-9345-5d2780545a2b" />
